@@ -24,6 +24,22 @@ jobs:
 
       - name: Install dependencies
         run: npm install
+    
+      - name: Debug Capacitor config
+        run: |
+          echo "Current directory:"
+          pwd
+          echo "Config file:"
+          cat capacitor.config.json
+          echo "Web directory:"
+          ls -la www
+
+      - name: Prepare web assets
+        run: |
+          mkdir -p www
+          cp index.html www/
+          cp manifest.webmanifest www/
+          cp sw.js www/
 
       - name: Prepare web assets
         run: |
