@@ -1,0 +1,10 @@
+{
+  "name": "ArrowZen",
+  "short_name": "ArrowZen",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#091514",
+  "theme_color": "#0b1716",
+  "description": "Tap. Flow. Escape. A relaxing arrow puzzle game.",
+  "icons": []
+}
